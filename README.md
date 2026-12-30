@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-release-integrity)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-release-integrity.zip)
+
 ![Release Integrity](docs/cover.svg)
 
 # Release Integrity
@@ -25,8 +30,7 @@ You supply the full file list. Check the rest of the folder, history, archives a
 ## Quickstart
 
 ```sh
-git clone https://github.com/Wassimyounes01/genesis-release-integrity.git
-cd genesis-release-integrity
+# Open a terminal inside the extracted project folder.
 npm test
 npm run demo
 ```
@@ -52,7 +56,7 @@ The tests document valid contracts, stale evidence, missing fields and failure b
 2. **Screen content.**
 3. **Verify consumer.**
 
-Use this module independently or find it in the [Genesis Suite](https://github.com/Wassimyounes01/genesis-suite). The suite connects planning, bounded workers, adaptation and evidence. Operational orchestration remains the responsibility of the host application.
+Use this module independently or find it in the **Genesis Suite**. The suite connects planning, bounded workers, adaptation and evidence. Operational orchestration remains the responsibility of the host application.
 
 ## Limits
 
