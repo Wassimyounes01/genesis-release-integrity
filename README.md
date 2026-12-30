@@ -2,7 +2,7 @@
 
 # Release Integrity
 
-Publish an explicit, inspectable package of known bytes.
+Before you share a code sample, check that **the files people receive match the files you reviewed**. Release Integrity records each chosen text file’s name, size and digital fingerprint.
 
 **Node.js 20+ · Built-in modules only · MIT · No daemon or model account required**
 
@@ -10,17 +10,17 @@ Publish an explicit, inspectable package of known bytes.
 
 ## Why use it
 
-A public export can accidentally include internal files or differ from reviewed bytes. Check an explicit text inventory and compare the consumer manifest.
+### Does the download match the reviewed copy?
 
-Use it for: **White-label source releases, sanitized examples and remote checkout verification.**
+Approve `README.md` and `index.cjs`, then compare a fresh download with that record. Both identical files pass. A one-character edit in `index.cjs` or an extra file in the submitted list makes the comparison fail.
 
-| A common starting point | This system adds | Why that helps |
-| --- | --- | --- |
-| Implicit assumptions and scattered state | An explicit, bounded input contract | You can inspect what was actually considered |
-| A success flag | A structured result with gaps and failure cases | Missing evidence remains visible |
-| A one-time example | Runnable positive and negative fixtures | You can test the behavior before adopting it |
+- **Publish a reusable template** — Check the selected text for a private project name or an email address before it appears in a public example.
+- **Investigate a download mismatch** — Compare a reader’s copy with the retained file list. File fingerprints help distinguish a content change from a missing file.
 
-This is a small library you integrate into your application. It is useful when this particular control is missing; it does not replace your existing agent, CI or business policy. These are design differences, not benchmark claims of superiority.
+> [!TIP]
+> Run `node examples/demo.cjs`. Find both paths in `manifest` and check that `ok` is true. The [tests](test/index.test.cjs) show what happens when a file changes.
+
+You supply the full file list. Check the rest of the folder, history, archives and images separately, and review the text yourself for sensitive details.
 
 ## Quickstart
 
